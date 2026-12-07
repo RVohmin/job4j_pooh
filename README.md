@@ -1,5 +1,4 @@
 # Проект job4j_pooh
-Проект разработан как финальное задание в теме изучения многопоточности. 
 Использован шаблон Producer - Consumer, многопоточный как сервер (Executors.newCachedThreadPool()),
 так и клиенты (Executors.newFixedThreadPool() - потоки по числу количества процессоров)
 В качестве хранилища текстовых JSON сообщений использованы ConcurrentHashMap, ConcurrentLinkedQueue. 
